@@ -1,0 +1,186 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  background-color: #050505; /* Cyberpunk minimal */
+  color: #e8e8e8;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+canvas {
+  display: block; /* Elimina el margen inferior extraño que los navegadores ponen a los elementos inline */
+}
+
+.spacer {
+  height: 120vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  opacity: 0.8;
+}
+.spacer.top {
+  background: linear-gradient(180deg, #222, #111);
+}
+.spacer.bottom {
+  background: linear-gradient(180deg, #111, #222);
+}
+
+/* Overlay content */
+main.overlay {
+  position: relative;
+  z-index: 10;
+}
+.work-head {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Horizontal gallery */
+#work .hwrap {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#work .hscroll {
+  display: flex;
+  height: 100%;
+  will-change: transform;
+  gap: 6vw;
+  padding: 0 8vw;
+}
+
+#work .panel {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(1000px 600px at 50% 30%, rgba(189,0,255,0.08), transparent 60%),
+              radial-gradient(1000px 600px at 50% 70%, rgba(0,243,255,0.08), transparent 60%),
+              #0a0a0a;
+  border-left: 1px solid rgba(255,255,255,0.06);
+  perspective: 1000px;
+}
+
+#work .panel h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: clamp(1.75rem, 4.5vw, 3rem);
+}
+
+#work .panel p {
+  margin: 0;
+  opacity: 0.8;
+}
+
+/* Loader */
+#loader {
+  position: fixed;
+  inset: 0;
+  background: #050505;
+  display: grid;
+  place-items: center;
+  z-index: 999;
+}
+
+.loader-title {
+  font-size: clamp(2.5rem, 12vw, 10rem);
+  margin: 0;
+  background: linear-gradient(90deg, #00f3ff, #bd00ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+}
+
+#loader .split {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* Card styles */
+#work .card {
+  width: min(72vw, 1100px);
+  height: min(55vh, 640px);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+  position: relative;
+  background: #0d0d0d;
+  transform-style: preserve-3d;
+  will-change: transform;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#work .card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(1.1) contrast(1.05);
+  transform: translateZ(30px) scale(1.03);
+  will-change: transform;
+}
+
+#work .card .caption {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  padding: 2rem;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.65) 70%);
+  transform: translateZ(60px);
+  will-change: transform;
+}
+
+#work .card .caption h3 {
+  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+}
+
+#work .card .caption p {
+  opacity: 0.9;
+}
+
+section {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 6rem 2rem;
+}
+
+/* Alineación exacta en Servicios: sin padding vertical extra */
+#services {
+  padding: 0 2rem;
+}
+
+section h1,
+section h2 {
+  margin: 0;
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+#hero h1 {
+  font-size: clamp(3rem, 12vw, 10rem);
+  background: linear-gradient(90deg, #00f3ff, #bd00ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+#services h2 {
+  font-size: clamp(2rem, 8vw, 6rem);
+  color: #bdbdbd;
+}
+
+#work h2, #contact h2 {
+  font-size: clamp(2rem, 7vw, 5.5rem);
+  color: #cfcfcf;
+}
+
+.subtitle {
+  margin-top: 1rem;
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  color: #9e9e9e;
+  text-align: center;
+}

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vue 3 + Three.js Custom Renderer</title>
+  </head>
+  <body>
+    <!-- Loader Overlay -->
+    <div id="loader" aria-hidden="true">
+      <div class="loader-inner">
+        <h1 class="loader-title">Nebula Agency</h1>
+      </div>
+    </div>
+
+    <main class="overlay">
+      <section id="hero">
+        <div>
+          <h1>Nebula Agency</h1>
+          <p class="subtitle">Experiencias digitales con alma cósmica</p>
+        </div>
+      </section>
+      <section id="services">
+        <div>
+          <h2>Servicios</h2>
+          <p class="subtitle">Branding, WebGL, Interacción, Performance</p>
+        </div>
+      </section>
+      <section id="work">
+        <div class="work-head">
+          <h2>Proyectos</h2>
+          <p class="subtitle">Interfaces performantes, experiencias WebGL, y microinteracciones</p>
+        </div>
+        <div class="hwrap">
+          <div class="hscroll" id="workScroller">
+            <article class="panel">
+              <div class="card">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80" alt="Proyecto 01" />
+                <div class="caption"><h3>Proyecto 01</h3><p>WebGL Showcase</p></div>
+              </div>
+            </article>
+            <article class="panel">
+              <div class="card">
+                <img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?auto=format&fit=crop&w=1600&q=80" alt="Proyecto 02" />
+                <div class="caption"><h3>Proyecto 02</h3><p>Interactive Story</p></div>
+              </div>
+            </article>
+            <article class="panel">
+              <div class="card">
+                <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80" alt="Proyecto 03" />
+                <div class="caption"><h3>Proyecto 03</h3><p>Brand Microsite</p></div>
+              </div>
+            </article>
+            <article class="panel">
+              <div class="card">
+                <img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?auto=format&fit=crop&w=1600&q=80" alt="Proyecto 04" />
+                <div class="caption"><h3>Proyecto 04</h3><p>3D Product</p></div>
+              </div>
+            </article>
+            <article class="panel">
+              <div class="card">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80" alt="Proyecto 05" />
+                <div class="caption"><h3>Proyecto 05</h3><p>Immersive Landing</p></div>
+              </div>
+            </article>
+            <article class="panel">
+              <div class="card">
+                <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=1600&q=80" alt="Proyecto 06" />
+                <div class="caption"><h3>Proyecto 06</h3><p>Performance UI</p></div>
+              </div>
+            </article>
+            <article class="panel">
+              <div class="card">
+                <img src="https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1600&q=80" alt="Proyecto 07" />
+                <div class="caption"><h3>Proyecto 07</h3><p>Motion System</p></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <div>
+          <h2>Colaboremos</h2>
+          <p class="subtitle">hello@nebula.agency</p>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+  </html>
